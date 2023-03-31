@@ -2,6 +2,8 @@
 
 A Node.js webapp.
 
+### Check out previous documentation of this app [here](https://github.com/sasjakoning/Sleepy-Dragon-WAFS#table-of-contents)
+
 ## About
 
 Sleepy Dragon is a mobile single page app that fetches random stories from an API that can be read.
