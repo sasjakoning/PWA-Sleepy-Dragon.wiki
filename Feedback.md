@@ -9,4 +9,4 @@ The second feedback session of this project was held on friday 31/03/2021. At th
 
 <br>
 
-To clear things up for myself I was instructed to return to basics and first try to make the app fully server side rendered and functional without any client side javascript. This would make it easier to implement the new things I had to do. Once i'd finished that I could look into the serviceworkers and getting the app to run offline.
+To clear things up for myself I was instructed to return to basics and first try to make the app fully server side rendered and functional without any client side javascript. This would make it easier to implement the new things I had to do. Once i'd finished that I could look into the service workers and getting the app to run offline.

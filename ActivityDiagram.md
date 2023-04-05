@@ -17,3 +17,8 @@ To get a clear view of the functions and features of the app, I created a activi
 <img src="images/activity-diagram-search.jpg" width="600">
 
 
+<br>
+
+Once I started working with Service Workers I updated the activity diagram to show the flow of the app with the Service Worker.
+
+<img src="images/activity-diagram-sw.jpg" width="600">
