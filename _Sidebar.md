@@ -4,6 +4,7 @@
 * [👾 Activity Diagram](https://github.com/sasjakoning/pwa-sleepy-dragon/wiki/activitydiagram)
 * [💡 Rendering](https://github.com/sasjakoning/pwa-sleepy-dragon/wiki/rendering)
 * [🦠 Critical Rendering Path](https://github.com/sasjakoning/pwa-sleepy-dragon/wiki/rendering)
+* [📈 To do](https://github.com/sasjakoning/pwa-sleepy-dragon/wiki/todo)
 
 ## Feedback
 * [👾 Feedback sessions](https://github.com/sasjakoning/pwa-sleepy-dragon/wiki/feedback)
